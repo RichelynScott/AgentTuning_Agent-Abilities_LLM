@@ -149,7 +149,7 @@ trio-websocket==0.10.2
 triton==2.0.0
 typing_extensions==4.5.0
 ua-parser==0.15.0
-urllib3==1.26.11
+urllib3==2.7.0
 user-agents==2.2.0
 virtualenv==20.16.6
 vl-convert-python==0.9.0
